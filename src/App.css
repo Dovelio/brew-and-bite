@@ -1,0 +1,44 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell main {
+  flex: 1;
+}
+
+.cart-toast {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.8rem 1.15rem;
+  background-color: var(--coffee-deep);
+  color: var(--bg-cream);
+  border: 1px solid rgba(250, 246, 240, 0.18);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-card);
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cart-toast__action {
+  color: var(--accent-orange);
+  font-weight: 700;
+  padding-left: 0.45rem;
+  border-left: 1px solid rgba(250, 246, 240, 0.22);
+}
+
+@media (max-width: 560px) {
+  .cart-toast {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    justify-content: space-between;
+  }
+}

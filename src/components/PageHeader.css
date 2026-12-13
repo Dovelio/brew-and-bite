@@ -1,0 +1,26 @@
+.page-header {
+  background-color: var(--bg-beige);
+  border-bottom: 1px solid var(--border-warm);
+  padding-block: clamp(2.25rem, 4.5vw, 3.5rem);
+}
+
+.page-header__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+  max-width: 700px;
+}
+
+.page-header__title {
+  font-size: clamp(2.35rem, 4.6vw, 3.65rem);
+  line-height: 1.08;
+  color: var(--coffee-deep);
+}
+
+.page-header__subtitle {
+  font-size: clamp(1rem, 1.35vw, 1.1rem);
+  color: var(--text-muted);
+  max-width: 54ch;
+  line-height: 1.65;
+}
